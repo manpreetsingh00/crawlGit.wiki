@@ -1,0 +1,1 @@
+here we write some page 2 content
